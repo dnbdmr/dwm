@@ -11,8 +11,8 @@ static const int rmaster            = 0;        /* 1 means master-area is initia
 static const int showbar            = 1;        /* 0 means no bar */
 static const int topbar             = 1;        /* 0 means bottom bar */
 static const int focusonwheel       = 1;
-static const char *fonts[]          = { "monospace:size=10" };
-static const char dmenufont[]       = "monospace:size=10";
+static const char *fonts[]          = { "monospace:size=11" };
+static const char dmenufont[]       = "monospace:size=11";
 static const char normbgcolor[]		= "#000000";
 static const char normbordercolor[]	= "#201020";
 static const char normfgcolor[]		= "#eeeeee";
@@ -122,6 +122,7 @@ static const Key keys[] = {
 	{ 0,							XF86XK_AudioLowerVolume, spawn, SHCMD("pactl set-sink-volume @DEFAULT_SINK@ -5% && pkill -37 dwmblocks") },
 	{ 0,							XF86XK_AudioRaiseVolume, spawn, SHCMD("pactl set-sink-volume @DEFAULT_SINK@ +5% && pkill -37 dwmblocks") },
 	{ 0,							XF86XK_AudioMute, spawn, SHCMD("pactl set-sink-mute @DEFAULT_SINK@ toggle && pkill -37 dwmblocks") },
+	{ 0,							XF86XK_AudioMicMute, spawn, SHCMD("pactl set-source-mute @DEFAULT_SOURCE@ toggle && pkill -37 dwmblocks") },
 };
 
 /* button definitions */
